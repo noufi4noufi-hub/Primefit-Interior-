@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prime Fit | Admin</title>
+  <link rel="stylesheet" href="admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <a href="index.html" class="back">← View public website</a>
+    <header><p>PRIME FIT • PRIVATE AREA</p><h1>Project manager</h1><span>Sign in to add and manage portfolio projects.</span></header>
+    <section class="panel" id="loginPanel">
+      <h2>Admin login</h2>
+      <label>Email<input id="email" type="email" autocomplete="username" placeholder="Your admin email"></label>
+      <label>Password<input id="password" type="password" autocomplete="current-password" placeholder="Your password"></label>
+      <button id="loginButton">Sign in</button><p class="message" id="loginMessage"></p>
+    </section>
+    <section class="panel hidden" id="dashboard">
+      <div class="dash-top"><h2>Add a project</h2><button class="secondary" id="logoutButton">Log out</button></div>
+      <form id="projectForm">
+        <label>Project name<input id="title" required maxlength="100" placeholder="e.g. Modern modular kitchen"></label>
+        <label>Category<select id="category"><option>Kitchen</option><option>Wardrobe</option><option>Bedroom</option><option>Other</option></select></label>
+        <label>Description<textarea id="description" rows="4" placeholder="Briefly describe the work..."></textarea></label>
+        <label>Choose photographs and/or videos<input id="media" type="file" accept="image/*,video/mp4,video/webm,video/quicktime" multiple required></label>
+        <small>Choose multiple files together. For the free storage tier, keep images compressed and videos short/small.</small>
+        <label class="check"><input id="published" type="checkbox" checked> Publish on website immediately</label>
+        <button id="publishButton" type="submit">Upload and publish project</button>
+        <p class="message" id="formMessage"></p>
+      </form>
+      <hr><h2>Existing projects</h2><div id="adminProjects" class="admin-projects">Loading…</div>
+    </section>
+    <p class="footnote">Keep this page private. Only the administrator account you authorize in Supabase can manage projects.</p>
+  </main>
+</body>
+</html>

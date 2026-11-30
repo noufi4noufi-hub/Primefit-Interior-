@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prime Fit Interior Installation — interior installation, carpentry and wood-fitting services across Kerala, Tamil Nadu and Karnataka.">
+  <title>Prime Fit | Interior Installation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Prime Fit home">
+      <span class="brand-mark">PF</span>
+      <span><strong>PRIME FIT</strong><small>INTERIOR INSTALLATION</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+      <a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">CRAFTSMANSHIP • PRECISION • TRUST</p>
+        <h1>We bring your<br><em>interior vision</em> to life.</h1>
+        <p class="hero-copy">Professional interior installation, carpentry and wood-fitting services for residential and commercial spaces.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#projects">Explore our work</a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-note">INTERIOR INSTALLATION SPECIALISTS</div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div>
+        <p class="eyebrow dark">ABOUT PRIME FIT</p>
+        <h2>Installation expertise.<br><em>Finishing that matters.</em></h2>
+      </div>
+      <div class="intro-copy">
+        <p>Prime Fit provides installation-based interior solutions, carpentry and wood-fitting services. Our teams focus on careful execution, quality finishing and dependable project delivery.</p>
+        <p>We undertake projects across <strong>Kerala, Tamil Nadu and Karnataka</strong>, working with homeowners, contractors and businesses.</p>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT WE DO</p><h2>Our <em>services</em></h2>
+        <p>Skilled teams for the details that make an interior complete.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card"><span>01</span><h3>Interior Installation</h3><p>Professional installation work for interior projects and fit-outs.</p></article>
+        <article class="service-card"><span>02</span><h3>Carpentry Work</h3><p>Experienced carpentry and on-site woodwork with neat finishing.</p></article>
+        <article class="service-card"><span>03</span><h3>Wood Fitting</h3><p>Accurate fitting, alignment and finishing for interior components.</p></article>
+        <article class="service-card"><span>04</span><h3>Subcontract Projects</h3><p>Reliable installation teams for contractors and interior companies.</p></article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading project-heading">
+        <div><p class="eyebrow dark">SELECTED WORK</p><h2>Our <em>projects</em></h2></div>
+        <p>Explore a selection of our completed work. New project photographs and videos will appear here when added through the admin dashboard.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="All">All projects</button>
+        <button class="filter" data-category="Kitchen">Kitchen</button>
+        <button class="filter" data-category="Wardrobe">Wardrobe</button>
+        <button class="filter" data-category="Bedroom">Bedroom</button>
+        <button class="filter" data-category="Other">Other</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <div class="empty-state">Project gallery is being prepared. Please check back soon.</div>
+      </div>
+    </section>
+
+    <section class="coverage">
+      <div><p class="eyebrow">WHERE WE WORK</p><h2>One team.<br><em>Three states.</em></h2></div>
+      <div class="state-list"><span>Kerala</span><span>Tamil Nadu</span><span>Karnataka</span></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div><p class="eyebrow dark">LET'S WORK TOGETHER</p><h2>Have a project<br>in <em>mind?</em></h2></div>
+      <div class="contact-info">
+        <p>Looking for an experienced installation team or subcontractor for your next interior project? Contact Prime Fit to discuss your requirements.</p>
+        <!-- Replace the phone number below with your WhatsApp number, including country code. -->
+        <a class="button button-dark" id="whatsappLink" href="https://wa.me/910000000000" target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+        <p class="contact-small">Kerala • Tamil Nadu • Karnataka</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#home">PRIME FIT</a><span>Interior Installation</span><span>© <span id="year"></span> Prime Fit. All rights reserved.</span></footer>
+
+  <dialog id="projectDialog" class="project-dialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+</body>
+</html>
