@@ -7,7 +7,7 @@ create table if not exists public.admins (
 );
 
 insert into public.admins (user_id)
-values ('YOUR_AUTH_USER_UUID')
+values ('a33e10d1-1b77-43e5-885c-b736de1f1bbc')
 on conflict (user_id) do nothing;
 
 create table if not exists public.projects (
