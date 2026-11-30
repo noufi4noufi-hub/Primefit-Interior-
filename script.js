@@ -17,7 +17,7 @@ document.getElementById("menuToggle").addEventListener("click", () => document.g
 document.querySelectorAll("#mainNav a").forEach(a => a.addEventListener("click", () => document.getElementById("mainNav").classList.remove("open")));
 
 // Change this to your WhatsApp number, including country code, without + or spaces.
-const WHATSAPP_NUMBER = "910000000000";
+const WHATSAPP_NUMBER = "+919645725759";
 document.getElementById("whatsappLink").href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Prime Fit, I would like to enquire about your interior installation services.")}`;
 
 function safeText(value="") {
