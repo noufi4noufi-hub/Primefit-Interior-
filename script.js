@@ -1,7 +1,7 @@
 // 1) Create a Supabase project and paste its Project URL and anon/public key below.
 // These are public browser credentials. NEVER put a service_role key in this file.
 const SUPABASE_URL = "https://hnbqfqrdtnjqvulozybl.supabase.co";
-const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRxa2V1bHptaWNucmd3c2tlcXJ2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwMTE4MDgsImV4cCI6MjExMTU4NzgwOH0.7lVBNrewDiyGSdRHvOjMCslG13VJrCw5iayh21UQ0TA";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhuYnFmcXJkdG5qcXZ1bG96eWJsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwNTg4MjMsImV4cCI6MjExMTYzNDgyM30.s9eoEgsGzt9mmQpd14cJmNvZ6EZEhreLorp6xEjmBfA";
 const STORAGE_BUCKET = "project-media";
 
 let db = null;
