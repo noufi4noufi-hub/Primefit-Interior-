@@ -1,6 +1,6 @@
 // Use the SAME Supabase URL and anon/public key as in script.js.
 const SUPABASE_URL = "https://dqkeulzmicnrgwskeqrv.supabase.co";
-const SUPABASE_ANON_KEY = "sb_publishable_1Ir7ylNRYm6Z84LZP4ttiA_m5TKez_M";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRxa2V1bHptaWNucmd3c2tlcXJ2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwMTE4MDgsImV4cCI6MjExMTU4NzgwOH0.7lVBNrewDiyGSdRHvOjMCslG13VJrCw5iayh21UQ0TA";
 const STORAGE_BUCKET = "project-media";
 const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
